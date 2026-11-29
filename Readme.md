@@ -222,13 +222,13 @@ Hi there! I'm **Shubham Singh**, an IT professional and Data Analyst passionate 
 
 Feel free to reach out if you have any questions, suggestions, or would like to collaborate!
 
-* 📧 **Email:** [iatco5h@gmail.com](mailto:iatco5h@gmail.com)
-* 📱 **Phone:** +91 9520132466
-* 💼 **LinkedIn:** [linkedin.com/in/shubham-singh-64827a228](https://www.linkedin.com/in/shubham-singh-64827a228/)
-* 🐙 **GitHub:** [github.com/Shubham496](https://github.com/Shubham496)
-
+* 📧 **Email:** [kumawatskshubham1994@gmail.com]
+* 📱 **Phone:** +91 9166440505
+* 💼 **LinkedIn:** [linkedin.com/in/shubham-kumawat-4a6855248]
+* 🐙 **GitHub:** [Bikestoresexcel]
 ---
 
 ## 📜 License
 
 This project is licensed under the [MIT License](https://opensource.org/licenses/MIT). You are free to use, modify, and share this project for academic, learning, or analytical portfolio purposes.
+
